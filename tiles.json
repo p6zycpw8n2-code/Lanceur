@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-07-16T13:27:36.636Z",
+  "updated": "2026-07-27T08:46:42.810Z",
   "categories": [
     {
       "id": "c1",
@@ -690,6 +690,11 @@
           "id": "t2-35",
           "label": "Accueil - Particulier | Géorisques",
           "url": "https://www.georisques.gouv.fr/"
+        },
+        {
+          "id": "t1785141996653",
+          "label": "Auto Tech",
+          "url": "https://autotech42.fr"
         }
       ],
       "bg": "img/842580.jpg"
