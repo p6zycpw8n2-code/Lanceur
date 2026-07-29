@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-07-27T08:46:42.810Z",
+  "updated": "2026-07-29T12:11:03.785Z",
   "categories": [
     {
       "id": "c1",
@@ -508,6 +508,11 @@
           "id": "t1-96",
           "label": "Sign Up - Replit",
           "url": "https://replit.com/~"
+        },
+        {
+          "id": "t1785327058732",
+          "label": "Ukrainian",
+          "url": "https://www.ukrlib.com.ua/quotes/quotes.php?qid=23"
         }
       ],
       "bg": "img/210071.jpg"
