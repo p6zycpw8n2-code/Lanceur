@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-07-29T12:11:03.785Z",
+  "updated": "2026-08-08T15:12:15.234Z",
   "categories": [
     {
       "id": "c1",
@@ -513,6 +513,11 @@
           "id": "t1785327058732",
           "label": "Ukrainian",
           "url": "https://www.ukrlib.com.ua/quotes/quotes.php?qid=23"
+        },
+        {
+          "id": "t1786201929998",
+          "label": "Lorerim",
+          "url": "https://www.lorerim.com"
         }
       ],
       "bg": "img/210071.jpg"
