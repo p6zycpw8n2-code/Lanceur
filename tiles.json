@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-08-08T15:12:15.234Z",
+  "updated": "2026-12-03T21:06:29.318Z",
   "categories": [
     {
       "id": "c1",
@@ -4329,6 +4329,11 @@
           "id": "t22-43",
           "label": "Pornhub",
           "url": "https://fr.pornhub.com/view_video.php?viewkey=ph5b392d66c1fc5"
+        },
+        {
+          "id": "t1796331209995",
+          "label": "xxxdan.com",
+          "url": "https://xxxdan.com/fr/"
         }
       ]
     },
