@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-03T21:06:29.318Z",
+  "updated": "2026-12-16T09:42:27.252Z",
   "categories": [
     {
       "id": "c1",
@@ -705,6 +705,11 @@
           "id": "t1785141996653",
           "label": "Auto Tech",
           "url": "https://autotech42.fr"
+        },
+        {
+          "id": "t1797414145266",
+          "label": "Banque de France",
+          "url": "https://accueil.banque-france.fr/uti/#/pp/espacepersonnel/consultation?message=demandeEnvoyee"
         }
       ],
       "bg": "img/842580.jpg"
