@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-16T09:42:27.252Z",
+  "updated": "2026-12-21T06:40:38.817Z",
   "categories": [
     {
       "id": "c1",
@@ -526,6 +526,16 @@
       "id": "c2",
       "name": "Administratif",
       "tiles": [
+        {
+          "id": "t1797835219212",
+          "label": "Printful",
+          "url": "https://www.printful.com/fr/dashboard/default"
+        },
+        {
+          "id": "t1797835234466",
+          "label": "Stripe",
+          "url": "https://dashboard.stripe.com/acct_1UoPWF3HGKr0qgC1/dashboard"
+        },
         {
           "id": "t2-1",
           "label": "Site officiel unique de télépa",
