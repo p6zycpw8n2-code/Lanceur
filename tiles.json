@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-22T06:21:56.914Z",
+  "updated": "2026-12-22T06:47:47.570Z",
   "categories": [
     {
       "id": "c1",
@@ -33,6 +33,11 @@
           "id": "t1-48",
           "label": "X",
           "url": "https://x.com/home"
+        },
+        {
+          "id": "t1797922058087",
+          "label": "OVH",
+          "url": "https://console.eu.ovhcloud.com"
         },
         {
           "id": "t1-1",
