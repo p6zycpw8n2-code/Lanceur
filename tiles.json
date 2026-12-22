@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-22T06:47:47.570Z",
+  "updated": "2026-12-22T07:22:10.642Z",
   "categories": [
     {
       "id": "c1",
@@ -33,6 +33,11 @@
           "id": "t1-48",
           "label": "X",
           "url": "https://x.com/home"
+        },
+        {
+          "id": "t1797924106252",
+          "label": "artgalen.com",
+          "url": "http://artgalen.com/wp-admin/"
         },
         {
           "id": "t1797922058087",
