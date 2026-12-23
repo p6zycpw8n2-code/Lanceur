@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-23T07:35:47.446Z",
+  "updated": "2026-12-23T08:04:25.090Z",
   "categories": [
     {
       "id": "c1",
@@ -38,6 +38,11 @@
           "id": "t1797924106252",
           "label": "artgalen.com",
           "url": "http://artgalen.com/wp-admin/"
+        },
+        {
+          "id": "t1798011371870",
+          "label": "Calculateur devis All",
+          "url": "https://artgalen.com/calculateur/"
         },
         {
           "id": "t1797922058087",
@@ -400,6 +405,11 @@
           "url": "https://gateway.systeme.io/b32354a0"
         },
         {
+          "id": "t1798011344167",
+          "label": "Calculateur devis caricature All",
+          "url": "https://artgalen.com/calculateur/"
+        },
+        {
           "id": "t1-74",
           "label": "Forgotten Trek",
           "url": "https://forgottentrek.com/"
@@ -545,11 +555,6 @@
           "id": "t1798007188419",
           "label": "rumble.com",
           "url": "https://rumble.com"
-        },
-        {
-          "id": "t1798011344167",
-          "label": "Calculateur devis caricature All",
-          "url": "https://artgalen.com/calculateur/"
         }
       ],
       "bg": "img/210071.jpg"
