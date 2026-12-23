@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-23T06:26:32.373Z",
+  "updated": "2026-12-23T07:35:47.446Z",
   "categories": [
     {
       "id": "c1",
@@ -545,6 +545,11 @@
           "id": "t1798007188419",
           "label": "rumble.com",
           "url": "https://rumble.com"
+        },
+        {
+          "id": "t1798011344167",
+          "label": "Calculateur devis caricature All",
+          "url": "https://artgalen.com/calculateur/"
         }
       ],
       "bg": "img/210071.jpg"
