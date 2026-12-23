@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-22T17:47:57.839Z",
+  "updated": "2026-12-23T06:26:32.373Z",
   "categories": [
     {
       "id": "c1",
@@ -515,14 +515,14 @@
           "url": "https://replit.com/~"
         },
         {
-          "id": "t1785327058732",
-          "label": "Ukrainian",
-          "url": "https://www.ukrlib.com.ua/quotes/quotes.php?qid=23"
-        },
-        {
           "id": "t1786201929998",
           "label": "Lorerim",
           "url": "https://www.lorerim.com"
+        },
+        {
+          "id": "t1785327058732",
+          "label": "Ukrainian",
+          "url": "https://www.ukrlib.com.ua/quotes/quotes.php?qid=23"
         },
         {
           "id": "t1797920514236",
@@ -540,6 +540,11 @@
               "url": "https://www.gearbest.ma"
             }
           ]
+        },
+        {
+          "id": "t1798007188419",
+          "label": "rumble.com",
+          "url": "https://rumble.com"
         }
       ],
       "bg": "img/210071.jpg"
