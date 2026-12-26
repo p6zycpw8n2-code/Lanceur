@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-23T08:04:25.090Z",
+  "updated": "2026-12-26T05:55:53.227Z",
   "categories": [
     {
       "id": "c1",
@@ -23,6 +23,11 @@
               "url": "https://openrouter.ai/models?output_modalities=image"
             }
           ]
+        },
+        {
+          "id": "t1798264543460",
+          "label": "Cockpit 2027",
+          "url": "https://cursor.com/canvas/store-c14df150-2fdb-485e-ad9b-c06f3eae6250/4cfe0ad1-0e4c-45fc-b425-275ca7778158"
         },
         {
           "id": "t1784001652941",
